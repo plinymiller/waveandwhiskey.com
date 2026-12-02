@@ -10,17 +10,20 @@
     var temp = box.querySelector('[data-wx-temp]'), desc = box.querySelector('[data-wx-desc]');
     function fail() { box.setAttribute('data-state', 'offline'); if (temp) temp.textContent = '--'; if (desc) desc.textContent = 'weather unavailable'; }
     if (!window.fetch) return fail();
-    var ctl = window.AbortController ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 10000);
-    fetch(URL, ctl ? { signal: ctl.signal } : {}).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) {
-        clearTimeout(timer);
-        var t = j && j.current && j.current.temperature_2m;
-        if (typeof t !== 'number') throw new Error('no data');
-        temp.textContent = Math.round(t) + '\u00B0F';
-        desc.textContent = CODES[j.current.weather_code] || '';
-        box.setAttribute('data-state', 'ok');
-      }).catch(function () { clearTimeout(timer); fail(); });
+    function load(tries) {
+      var ctl = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 8000);
+      fetch(URL, ctl ? { signal: ctl.signal } : {}).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (j) {
+          clearTimeout(timer);
+          var t = j && j.current && j.current.temperature_2m;
+          if (typeof t !== 'number') throw new Error('no data');
+          temp.textContent = Math.round(t) + '\u00B0F';
+          desc.textContent = CODES[j.current.weather_code] || '';
+          box.setAttribute('data-state', 'ok');
+        }).catch(function () { clearTimeout(timer); if (tries > 1) load(tries - 1); else fail(); });
+    }
+    load(3);
   }
   Array.prototype.forEach.call(document.querySelectorAll('[data-weather]'), init);
 })();
