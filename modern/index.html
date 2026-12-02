@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wave and Whiskey — Modern edition</title>
+<meta name="description" content="The Wave and Whiskey: a basement bar named for the Hawkeye Wave, the minute a stadium waves to the kids in the hospital window. Modern edition.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="../fonts/Sora-normal-400-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{--night:#0c0d0e;--night2:#16181a;--line:#2a2d30;--paper:#f2f3f1;--white:#fff;--text:#16181a;--muted:#575d62;--gold:#f6b800;--goldtext:#7a5800;
+ --display:'Sora','Helvetica Neue',Arial,sans-serif;--body:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--text);font-family:var(--body);font-size:1.12rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100%);padding-inline:1.5rem;margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.2;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.6vw,3.4rem)}
+p{max-width:62ch}
+
+/* hero */
+.top{position:absolute;inset:0 0 auto;z-index:5;color:#fff;padding:0 0 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:1.3rem}
+.logo{font-family:var(--display);font-weight:700;font-size:1.05rem;text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:1.6rem;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:500;font-size:.98rem;padding:.3rem 0;border-bottom:2px solid transparent}
+.top nav a:hover,.top nav a:focus-visible{border-bottom-color:var(--gold)}
+.hero{padding:clamp(7rem,14vh,9rem) 0 clamp(2.5rem,6vh,4.5rem);position:relative;min-height:100svh;background:var(--night);color:#fff;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:60% 45%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,13,14,.55) 0,rgba(12,13,14,.2) 35%,rgba(12,13,14,.92) 100%)}
+.hero .wrap{position:relative}
+h1{font-size:clamp(3rem,10vw,8.4rem);font-weight:800;letter-spacing:-.04em;line-height:1.05}
+h1 em{font-style:normal;color:var(--gold)}
+.hero .sub{font-size:clamp(1.15rem,2vw,1.5rem);max-width:34ch;margin:1.6rem 0 2rem;color:#e8eaec}
+.actions{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--body);font-weight:700;font-size:1.05rem;padding:.95rem 1.7rem;border-radius:999px;text-decoration:none;cursor:pointer;border:2px solid var(--gold);background:var(--gold);color:#111}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn:hover,.btn:focus-visible{background:#fff;border-color:#fff;color:#111}
+.btn.line:hover,.btn.line:focus-visible{background:#fff;color:#111}
+.wx{margin:0;display:inline-flex;gap:.6rem;align-items:baseline;flex-wrap:wrap;font-size:.98rem;color:#e8eaec;background:rgba(12,13,14,.5);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.4rem 1rem}
+.wx b{font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--gold);white-space:nowrap}
+.wx span{white-space:nowrap}.wx[data-state=offline] b{display:none}
+.ripple{position:absolute;right:clamp(2rem,10vw,9rem);bottom:clamp(5rem,16vh,10rem);width:0;height:0;pointer-events:none}
+.ripple i{position:absolute;left:0;top:0;width:60px;height:60px;margin:-30px 0 0 -30px;border:2px solid var(--gold);border-radius:50%;opacity:0}
+.ripple.waving i{animation:ring 2.6s ease-out forwards}
+.ripple.waving i:nth-child(2){animation-delay:.35s}.ripple.waving i:nth-child(3){animation-delay:.7s}.ripple.waving i:nth-child(4){animation-delay:1.05s}
+@keyframes ring{0%{transform:scale(.3);opacity:.9}100%{transform:scale(14);opacity:0}}
+
+/* numbers */
+.nums{background:var(--night);color:#fff;padding:.5rem 0}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.nums div{padding:2.4rem 1.4rem;border-left:1px solid var(--line)}
+.nums div:first-child{border-left:0}
+.nums b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,3.6vw,3rem);letter-spacing:-.03em;line-height:1;color:var(--gold)}
+.nums span{display:block;margin-top:.6rem;color:#b9bec2;font-size:1rem}
+
+section{padding:clamp(4rem,9vw,7.5rem) 0}
+/* story */
+.story .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+.story .side{position:sticky;top:2rem}
+.story blockquote{margin-top:2rem;font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.5;letter-spacing:-.01em}
+.story cite{display:block;margin-top:.9rem;font-family:var(--body);font-style:normal;font-weight:400;font-size:.95rem;color:var(--muted)}
+.story .body p{font-size:1.2rem}
+.story .body p+p{margin-top:1.3rem}
+.story .body p:first-child{font-size:1.45rem;line-height:1.5;font-weight:500}
+details.sources{margin-top:2.2rem;font-size:.98rem;color:var(--muted)}
+details.sources summary{cursor:pointer;font-weight:700;color:var(--text)}
+details.sources ul{margin:.8rem 0 0 1.2rem;display:grid;gap:.4rem}
+.give{margin-top:1.6rem;padding:1.1rem 1.3rem;background:var(--white);border-radius:14px;font-size:1rem;max-width:none;border:1px solid #dcdfe0}
+.give a{font-weight:700}
+
+/* room */
+.room{background:var(--white)}
+.mosaic{display:grid;grid-template-columns:7fr 5fr;gap:1.2rem;margin-top:2.4rem;align-items:stretch}
+.mosaic figure{overflow:hidden;border-radius:18px;background:var(--night)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{display:none}
+.room .lead{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end}
+.room .lead p{font-size:1.2rem}
+.menu{margin-top:2rem;border-top:2px solid var(--text)}
+.menu div{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid #d6d9db}
+.menu span:first-child{font-weight:700}
+.menu span:last-child{color:var(--goldtext);font-weight:600;text-align:right}
+.needs{color:var(--goldtext);font-weight:600;font-size:1rem}
+
+/* host */
+.host .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.host figure.main img{border-radius:18px}
+.host figcaption{font-size:.95rem;color:var(--muted);padding-top:.7rem}
+.host h2{margin-bottom:1.2rem}
+.badges{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:2rem}
+.badges figure{width:min(190px,44%)}
+.badges img{border-radius:12px}
+
+/* schedule */
+.sched{background:var(--night);color:#fff}
+.sched h2{margin-bottom:2.2rem}
+.sch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.sch-col{background:var(--night2);border:1px solid var(--line);border-radius:16px;padding:1.4rem}
+.sch-sport{font-size:1.15rem;margin-bottom:1rem;color:var(--gold)}
+.sch-sport a{color:inherit;text-decoration:none}.sch-sport a:hover,.sch-sport a:focus-visible{text-decoration:underline}
+.sch-list{list-style:none;padding:0;display:grid;gap:1.1rem}
+.sch-game span{display:block}
+.sch-when{font-size:.9rem;font-weight:600;color:#b9bec2}
+.sch-opp{font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.4}
+.sch-meta{font-size:.92rem;color:#b9bec2}.sch-empty{color:#b9bec2}
+.sch-foot{margin-top:1.6rem;color:#b9bec2;font-size:.98rem;max-width:none}.sch-foot a{color:var(--gold)}
+
+/* rules */
+.rules ol{list-style:none;padding:0;counter-reset:r;margin-top:2.2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.6rem}
+.rules li{counter-increment:r;border-top:3px solid var(--text);padding-top:1rem}
+.rules li::before{content:counter(r,decimal-leading-zero);display:block;font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;margin-bottom:.8rem}
+.rules li b{display:block;font-family:var(--display);font-size:1.25rem;margin-bottom:.3rem}
+
+footer{background:var(--night);color:#b9bec2;padding:3rem 0;font-size:.98rem}
+footer a{color:var(--gold)}
+footer p{margin:.4rem 0;max-width:90ch}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem 2.4rem;align-items:start;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid var(--line)}
+.contact h3{font-size:1.05rem;color:#fff;margin-bottom:.3rem}
+.contact address{font-style:normal;color:#e8eaec;font-size:1.1rem;line-height:1.5}
+.contact p{margin:0}.contact a{color:#e8eaec;font-size:1.1rem}
+.credit{display:flex;flex-direction:column;gap:.5rem;text-decoration:none;justify-self:end;align-items:flex-start}
+.credit span{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#b9bec2}
+.credit img{width:170px;height:auto}
+@media (max-width:860px){
+ .story .wrap,.host .wrap,.room .lead{grid-template-columns:1fr}
+ .story .side{position:static}
+ .mosaic{grid-template-columns:1fr}
+ .nums .wrap{grid-template-columns:1fr 1fr}
+ .nums div{border-left:0}
+ .top nav{display:none}
+ .credit{justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ripple.waving i{animation:none}}
+</style>
+</head>
+<body>
+
+
+<main id="top">
+<section class="hero" aria-label="Welcome">
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">The Wave &amp; Whiskey</a>
+  <nav aria-label="Sections"><a href="#story">The Wave</a><a href="#room">The Room</a><a href="#host">The Host</a><a href="#games">Hawkeyes</a><a href="#rules">Rules</a></nav>
+</div></header>
+  <div class="bg"><picture><source srcset="../photos/bar-hero.webp" type="image/webp"><img src="../photos/bar-hero.jpg" alt="Kevin&rsquo;s basement bar: a live-edge slab bar top on two whiskey barrels, leather stools and a lit back bar of whiskey." width="1448" height="1086" fetchpriority="high"></picture></div>
+  <div class="ripple" id="ripple" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <h1>The Wave <em>&amp;</em> Whiskey</h1>
+    <p class="sub">A basement bar named for the kindest minute in college football.</p>
+    <div class="actions"><button class="btn" type="button" data-wave="#ripple">Send a wave</button><a class="btn line" href="#story">Read the story</a><p class="wx" data-weather data-state="loading"><span>Outside in Bondurant, IA</span> <b data-wx-temp>--</b> <span data-wx-desc></span></p></div>
+  </div>
+</section>
+
+<section class="nums" aria-label="The Wave at a glance"><div class="wrap">
+  <div><b>Sept. 2, 2017</b><span>The first Wave</span></div>
+  <div><b>70,000+</b><span>Fans turn and wave</span></div>
+  <div><b>12th floor</b><span>Where the kids watch</span></div>
+  <div><b>Every home game</b><span>At the end of the first quarter</span></div>
+</div></section>
+
+<section id="story" class="story"><div class="wrap">
+  <div class="side">
+    <h2>A bar named for a wave</h2>
+    <blockquote>&ldquo;Being a part of that is good medicine.&rdquo;<cite>Gwen Senio, child life manager at the children&rsquo;s hospital, speaking to CNN in 2017</cite></blockquote>
+  </div>
+  <div class="body">
+    <p>It began with a Facebook post. In May 2017, a Hawkeye fan named Krista Young was scrolling a fan page when she had a quick idea: what if the whole stadium turned and waved to the kids watching from the new children&rsquo;s hospital next door?</p><p>The hospital had just opened beside the stadium, and its 12th-floor windows look straight down on the field. Families and staff nicknamed that floor the press box.</p><p>On September 2, 2017, at the home opener against Wyoming, the first quarter ended and it happened. About 70,000 people turned toward the hospital and waved. Young filmed it from her seat, and all she could say was &ldquo;It&rsquo;s working!&rdquo; Upstairs, children did whatever it took to get to those windows, and they waved back.</p><p>Opposing players and even the referees joined in. The hospital&rsquo;s child life team noticed the windows covered in little handprints after the games, and that fall the football program was named a Disney Sports Spirit Award winner for it. The wave has happened at every home game since, and from 2022 on the week&rsquo;s Kid Captain helps choose the song that plays.</p><p>It costs nothing, takes about a minute, and tells a child in a hospital bed that a stadium full of strangers sees them. That is the whole idea behind this room: wave first, then pour.</p>
+    <details class="sources"><summary>Sources for the Wave story</summary><ul><li><a href="https://www.cnn.com/2017/11/17/sport/tailgating-iowa-hawkeyes-kinnick-wave-tradition" rel="noopener">CNN, &ldquo;How social media spawned football&rsquo;s coolest new tradition&rdquo; (Nov. 17, 2017)</a></li><li><a href="https://www.cbssports.com/college-football/news/history-of-the-hawkeye-wave-how-iowas-iconic-college-football-tradition-began/" rel="noopener">CBS Sports, &ldquo;History of the Hawkeye Wave&rdquo; (Sept. 5, 2024)</a></li><li><a href="https://hawkeyesports.com/wave" rel="noopener">Hawkeye Sports, &ldquo;The Hawkeye Wave&rdquo;</a></li><li><a href="https://hawkeyesports.com/news/2017/11/20/iowa-football-program-to-receive-disney-sports-spirit-award" rel="noopener">Hawkeye Sports, Disney Sports Spirit Award news (Nov. 20, 2017)</a></li></ul></details>
+    <p class="give">The Wave and Whiskey is not affiliated with, sponsored by or endorsed by the University of Iowa, UI Health Care, the Hawkeyes or the Stead Family Children&rsquo;s Hospital. If the story moves you, the hospital&rsquo;s own page lists ways to give: <a href="https://uihc.org/childrens/ways-give-stead-family-childrens-hospital" rel="noopener">Ways to give to Stead Family Children&rsquo;s Hospital</a>.</p>
+  </div>
+</div></section>
+
+<section id="room" class="room"><div class="wrap">
+  <div class="lead">
+    <div>
+      <h2>Wave first. Pour second.</h2>
+    </div>
+    <div>
+      <p>A live-edge slab on two whiskey barrels, leather stools, and a back bar that glows after dark. A private home bar, built by hand, where the first toast goes to the kids at the window.</p>
+      <p class="needs" style="margin-top:.8rem">[NEEDS: Kevin to approve the toast wording and confirm seating count]</p>
+    </div>
+  </div>
+  <div class="mosaic">
+    <figure><picture><source srcset="../photos/bar-barrels.webp" type="image/webp"><img src="../photos/bar-barrels.jpg" alt="Live-edge slab bar top on two whiskey barrels with leather stools." width="1303" height="598" loading="lazy"></picture></figure>
+    <figure><picture><source srcset="../photos/shelf.webp" type="image/webp"><img src="../photos/shelf.jpg" alt="Two lit wood shelves of whiskey and bourbon bottles against a dark wall." width="1800" height="1215" loading="lazy"></picture></figure>
+  </div>
+  <div class="menu">
+    <div><span>Tonight&rsquo;s pour</span><span>[NEEDS: Kevin&rsquo;s list]</span></div>
+    <div><span>House old fashioned</span><span>[NEEDS: Kevin&rsquo;s recipe]</span></div>
+    <div><span>The bottle worth waiting for</span><span>[NEEDS: Kevin&rsquo;s pick]</span></div>
+  </div>
+</div></section>
+
+<section id="host" class="host"><div class="wrap">
+  <figure class="main"><picture><source srcset="../photos/kevin-portrait.webp" type="image/webp"><img src="../photos/kevin-portrait.jpg" alt="Black and white photograph of a young Kevin in uniform and sunglasses, giving a thumbs up." width="1069" height="927" loading="lazy"></picture><figcaption>Kevin, in uniform. [NEEDS: year and place, if he wants them shown]</figcaption></figure>
+  <div>
+    <h2>Kevin Fina, your host</h2>
+    <p>He built the room, stocks the shelf, and makes sure everyone feels welcome the second they sit down.</p>
+    <p class="needs" style="margin-top:1rem">[NEEDS: Kevin&rsquo;s own words, why he built the bar]</p>
+    <div class="badges">
+      <figure><img src="../photos/honor-card.jpg" alt="Card reading: Honoring Kevin E Fina, The National Military Monument." width="618" height="618" loading="lazy"><figcaption>Honoring Kevin E. Fina, The National Military Monument.</figcaption></figure>
+      <figure><img src="../photos/fina-crest.jpg" alt="The Fina family shield: four vintage family portraits behind the name FINA, on a wood background." width="496" height="433" loading="lazy"><figcaption>The Fina family shield.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section id="games" class="sched"><div class="wrap">
+  <h2>Upcoming Hawkeyes</h2>
+  <div data-schedule data-per="4" data-base="../"><p class="sch-foot">Loading the schedule&hellip; <a href="https://hawkeyesports.com/">hawkeyesports.com</a></p></div>
+</div></section>
+
+<section id="rules" class="rules"><div class="wrap">
+  <h2>House rules</h2>
+  <ol><li><b>Wave first.</b><span>Say hello when you come through the door. It is the one rule that matters.</span></li><li><b>No lemonade.</b><span>Nobody here was handed lemons, and if they were, we are pouring whiskey instead.</span></li><li><b>Pour slow.</b><span>Good whiskey and good company both want time.</span></li><li><b>Everyone gets home.</b><span>Know your limit and ask for a ride before you need one.</span></li></ol>
+  <p class="needs" style="margin-top:1.8rem">Draft house-rules copy. [NEEDS: Kevin to edit] &middot; Doors open by invitation only. [NEEDS: how guests ask for an invite]</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="contact">
+    <div><h3>Find the bar</h3><address>Grant Street S<br>Bondurant, IA</address></div>
+    <div><h3>Call Kevin</h3><p><a href="tel:+15159818918">(515) 981-8918</a></p></div>
+    <a class="credit" href="https://b-tuff.co" rel="noopener"><span>Designed by</span><img src="../brand/btuff-logo-white.png" alt="B-Tuff" width="420" height="49" loading="lazy"></a>
+  </div>
+  <p>&copy; 2026 The Wave and Whiskey. Private home bar, by invitation. Please drink responsibly; legal drinking age only.</p>
+  <p>An unofficial fan tribute. Not affiliated with, sponsored by or endorsed by the University of Iowa, UI Health Care, the Stead Family Children&rsquo;s Hospital or any athletic conference.</p>
+  <p><a href="https://open-meteo.com/" rel="noopener">Weather by Open-Meteo</a> &middot; Concept 2 of 3 &middot; <a href="../">See all three versions</a> &middot; <a href="../retro/">Retro</a> &middot; <a href="../heritage/">Heritage</a></p>
+</div></footer>
+<script src="../assets/weather.js" defer></script>
+<script src="../assets/schedule.js" defer></script>
+<script src="../assets/wave.js" defer></script>
+</body>
+</html>

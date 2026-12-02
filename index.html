@@ -7,37 +7,36 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
-:root{--bg:#14120f;--cream:#efe6d2;--amber:#d98a2b;--muted:#a99f8b}
+:root{--bg:#121110;--cream:#efe6d2;--gold:#e2b12c;--muted:#b3a98f}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--cream);font-family:'DM Sans',Arial,sans-serif;font-size:1.1rem;line-height:1.6;min-height:100svh}
-.wrap{width:min(1100px,100% - 3rem);margin-inline:auto;padding:4rem 0}
-h1{font-family:'Gloock',Georgia,serif;font-weight:400;font-size:clamp(2.6rem,7vw,5rem);line-height:1.02;letter-spacing:-.02em}
-h1 em{color:var(--amber);font-style:normal}
-.sub{color:var(--muted);margin:1rem 0 3rem;max-width:56ch}
+body{background:var(--bg);color:var(--cream);font-family:'Source Sans 3',Arial,sans-serif;font-size:1.15rem;line-height:1.65;min-height:100svh}
+.wrap{width:min(1100px,100%);padding:4rem 1.5rem;margin-inline:auto}
+h1{font-family:'Zilla Slab',Georgia,serif;font-weight:700;font-size:clamp(2.8rem,7vw,5rem);line-height:1.1;color:var(--gold)}
+.sub{color:var(--muted);margin:1.2rem 0 3rem;max-width:60ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
-a.card{display:block;text-decoration:none;color:inherit;border:1px solid #3a342a;background:#1b1813;transition:border-color .2s,transform .2s}
-a.card:hover,a.card:focus-visible{border-color:var(--amber);transform:translateY(-3px)}
-.thumb{aspect-ratio:16/10;overflow:hidden}
+a.card{display:block;text-decoration:none;color:inherit;border:1px solid #3a342a;background:#1b1914;transition:border-color .2s,transform .2s}
+a.card:hover,a.card:focus-visible{border-color:var(--gold);transform:translateY(-3px)}
+.thumb{aspect-ratio:16/10;overflow:hidden;background:#000}
 .thumb img{width:100%;height:100%;object-fit:cover}
 .card .t{padding:1.2rem 1.3rem 1.5rem}
-.card b{display:block;font-family:'Gloock',Georgia,serif;font-weight:500;font-size:1.6rem}
-.card span{color:var(--muted);font-size:1rem}
-.s .thumb img{filter:sepia(.75) brightness(.7) contrast(1.1)}
-.h .thumb img{filter:contrast(1.1) grayscale(.2)}
-.h{border-top:4px solid #f5c400}.s{border-top:4px solid #c4a05a}.t3{border-top:4px solid #8fc3b6}
-p.foot{margin-top:3rem;color:var(--muted);font-size:.95rem;max-width:70ch}
+.card b{display:block;font-family:'Zilla Slab',Georgia,serif;font-weight:700;font-size:1.7rem;line-height:1.2}
+.card span{color:var(--muted);font-size:1.05rem}
+.r .thumb img{filter:sepia(.5) saturate(1.2) contrast(1.05)}
+.m .thumb img{filter:contrast(1.1) saturate(1.05)}
+.h .thumb img{filter:grayscale(.3) contrast(1.1) sepia(.2)}
+p.foot{margin-top:3rem;color:var(--muted);font-size:1rem;max-width:72ch}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>The Wave <em>&amp;</em> Whiskey</h1>
-  <p class="sub">Three homepage concepts for Kevin's basement bar. Pick a favorite, mix and match, or tell us what to change.</p>
+  <h1>The Wave &amp; Whiskey</h1>
+  <p class="sub">Three homepage concepts for Kevin&rsquo;s basement bar, each built around the Hawkeye Wave: the end-of-first-quarter moment when a stadium turns and waves to the kids in the children&rsquo;s hospital window. Pick a favorite, mix and match, or tell us what to change.</p>
   <div class="grid">
-    <a class="card s" href="speakeasy/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin's bar in a sepia speakeasy treatment" width="1448" height="1086"></div><div class="t"><b>1. Speakeasy</b><span>Brass, oxblood and a blackletter house dedication.</span></div></a>
-    <a class="card h" href="hawkeye/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin's bar, game-day edition" width="1448" height="1086"></div><div class="t"><b>2. Game-day</b><span>Black and gold, built for Iowa Saturdays.</span></div></a>
-    <a class="card t3" href="tide/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin's bar, High Tide edition" width="1448" height="1086"></div><div class="t"><b>3. High Tide</b><span>Sea, amber and oak. Where the tide meets the barrel.</span></div></a>
+    <a class="card r" href="retro/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin&rsquo;s bar in a warm vintage treatment" width="1448" height="1086"></div><div class="t"><b>1. Retro</b><span>A vintage game-day program and postcard.</span></div></a>
+    <a class="card m" href="modern/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin&rsquo;s bar, modern edition" width="1448" height="1086"></div><div class="t"><b>2. Modern</b><span>Clean and contemporary, with a wave you can send.</span></div></a>
+    <a class="card h" href="heritage/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin&rsquo;s bar, Iowa heritage edition" width="1448" height="1086"></div><div class="t"><b>3. Iowa heritage</b><span>Barns, barn quilts, corn rows and river, in black and gold.</span></div></a>
   </div>
-  <p class="foot">Private home bar. Draft concepts, not indexed. Items marked [NEEDS] are waiting on Kevin or Brian.</p>
+  <p class="foot">Private home bar. Draft concepts, not indexed. Items marked [NEEDS] are waiting on Kevin or Brian. An unofficial fan tribute, not affiliated with the University of Iowa or the Stead Family Children&rsquo;s Hospital.</p>
 </div>
 </body>
 </html>
