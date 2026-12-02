@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wave and Whiskey — three homepage concepts</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--bg:#14120f;--cream:#efe6d2;--amber:#d98a2b;--muted:#a99f8b}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--cream);font-family:'DM Sans',Arial,sans-serif;font-size:1.1rem;line-height:1.6;min-height:100svh}
+.wrap{width:min(1100px,100% - 3rem);margin-inline:auto;padding:4rem 0}
+h1{font-family:'Gloock',Georgia,serif;font-weight:400;font-size:clamp(2.6rem,7vw,5rem);line-height:1.02;letter-spacing:-.02em}
+h1 em{color:var(--amber);font-style:normal}
+.sub{color:var(--muted);margin:1rem 0 3rem;max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+a.card{display:block;text-decoration:none;color:inherit;border:1px solid #3a342a;background:#1b1813;transition:border-color .2s,transform .2s}
+a.card:hover,a.card:focus-visible{border-color:var(--amber);transform:translateY(-3px)}
+.thumb{aspect-ratio:16/10;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.card .t{padding:1.2rem 1.3rem 1.5rem}
+.card b{display:block;font-family:'Gloock',Georgia,serif;font-weight:500;font-size:1.6rem}
+.card span{color:var(--muted);font-size:1rem}
+.s .thumb img{filter:sepia(.75) brightness(.7) contrast(1.1)}
+.h .thumb img{filter:contrast(1.1) grayscale(.2)}
+.h{border-top:4px solid #f5c400}.s{border-top:4px solid #c4a05a}.t3{border-top:4px solid #8fc3b6}
+p.foot{margin-top:3rem;color:var(--muted);font-size:.95rem;max-width:70ch}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>The Wave <em>&amp;</em> Whiskey</h1>
+  <p class="sub">Three homepage concepts for Kevin's basement bar. Pick a favorite, mix and match, or tell us what to change.</p>
+  <div class="grid">
+    <a class="card s" href="speakeasy/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin's bar in a sepia speakeasy treatment" width="1448" height="1086"></div><div class="t"><b>1. Speakeasy</b><span>Brass, oxblood and a blackletter house dedication.</span></div></a>
+    <a class="card h" href="hawkeye/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin's bar, game-day edition" width="1448" height="1086"></div><div class="t"><b>2. Game-day</b><span>Black and gold, built for Iowa Saturdays.</span></div></a>
+    <a class="card t3" href="tide/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin's bar, High Tide edition" width="1448" height="1086"></div><div class="t"><b>3. High Tide</b><span>Sea, amber and oak. Where the tide meets the barrel.</span></div></a>
+  </div>
+  <p class="foot">Private home bar. Draft concepts, not indexed. Items marked [NEEDS] are waiting on Kevin or Brian.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wave and Whiskey — High Tide edition</title>
+<meta name="description" content="The Wave and Whiskey: where the tide meets the barrel. A basement bar with a live-edge slab and a lit back bar. High Tide concept.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="../fonts/Gloock-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{
+  --tide:#0f2c35; --tide2:#16404c; --glass:#8fc3b6; --foam:#eaf2ef; --sand:#d3e6e0; --amber:#d98a2b; --amber-d:#8a5212; --oak:#5e3d22; --ink:#10242b;
+  --serif:'Gloock','Georgia',serif; --sans:'DM Sans','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--foam);color:var(--ink);font-family:var(--sans);font-size:1.1rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--amber-d)}
+.wrap{width:min(1140px,100%);padding-inline:1.5rem;margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;font-weight:400}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.01em}
+h2 em{font-style:normal;color:var(--amber-d)}
+h1 em,.prop h2 em{font-style:normal;color:var(--amber)}
+p{max-width:58ch}
+
+header.nav{position:absolute;inset:0 0 auto;z-index:5;padding:1.4rem 0;color:var(--foam)}
+header.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-family:var(--serif);font-size:1.4rem;color:var(--foam);text-decoration:none;font-weight:500}
+.logo em{color:var(--amber)}
+header.nav nav{display:flex;gap:1.8rem}
+header.nav nav a{color:var(--foam);text-decoration:none;font-weight:500;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+header.nav nav a:hover,header.nav nav a:focus-visible{border-bottom-color:var(--amber)}
+
+/* hero */
+.hero{background:var(--tide);color:var(--foam);position:relative;padding:8rem 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;padding-bottom:6rem}
+h1{font-size:clamp(3.2rem,8vw,6.4rem);letter-spacing:-.025em;margin:1rem 0 1.4rem;color:var(--foam)}
+.hero p.lede{font-size:1.3rem;color:var(--sand);max-width:30ch}
+.hero .actions{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.9rem 1.8rem;border-radius:999px;font-weight:700;text-decoration:none;background:var(--amber);color:var(--tide);border:2px solid var(--amber)}
+.btn.line{background:transparent;color:var(--foam);border-color:var(--glass)}
+.btn:hover,.btn:focus-visible{background:var(--foam);border-color:var(--foam);color:var(--tide)}
+.hero .photo{border-radius:240px 240px 24px 24px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.swell{display:block;width:100%;height:auto;position:absolute;bottom:-1px;left:0;color:var(--foam)}
+
+section{padding:clamp(4rem,8vw,7rem) 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.split p+p{margin-top:1rem}
+.split h2{margin:.7rem 0 1.2rem}
+figure img{border-radius:20px}
+figcaption{font-size:.95rem;color:#47606a;padding-top:.7rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2.4rem}
+.pair div{border-top:2px solid var(--glass);padding-top:1rem}
+.pair h3{font-size:1.5rem;margin-bottom:.4rem}
+
+/* band */
+.band{background:var(--tide);color:var(--foam);text-align:center}
+.band h2{max-width:20ch;margin:.8rem auto 0;color:var(--foam)}
+.band p{margin:1.4rem auto 0;color:var(--sand);font-size:1.2rem}
+
+/* shelf */
+.shelf{background:var(--sand)}
+.shelf .photo img{border-radius:20px 20px 20px 90px}
+.menu{margin-top:1.6rem}
+.menu div{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid rgba(16,36,43,.2)}
+.menu span:first-child{font-family:var(--serif);font-size:1.3rem}
+.menu span:last-child{color:var(--amber-d);font-weight:500;text-align:right;align-self:center;font-size:1rem}
+
+/* rules */
+.rules ol{list-style:none;padding:0;counter-reset:r;margin-top:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.6rem 2.4rem}
+.rules li{counter-increment:r;padding-top:1rem;border-top:2px solid var(--glass)}
+.rules li::before{content:counter(r,decimal-leading-zero);display:block;font-family:var(--serif);font-size:2.4rem;color:var(--amber);line-height:1;margin-bottom:.4rem}
+.rules li b{display:block;font-family:var(--serif);font-weight:500;font-size:1.35rem;margin-bottom:.2rem}
+
+/* prop */
+.prop{background:var(--tide2);color:var(--foam)}
+.prop .split{align-items:start}
+.prop h2{color:var(--foam)}
+.prop figcaption{color:var(--glass)}
+.badges{display:flex;gap:1.4rem;margin-top:2rem;flex-wrap:wrap}
+.badges figure{width:min(200px,44%)}
+.badges img{border-radius:12px}
+.needs{color:var(--amber-d)}
+.prop .needs{color:#f0b866}
+.invite{text-align:center;background:var(--foam)}
+.invite p{margin:1rem auto 0}
+footer{background:var(--tide);color:var(--sand);padding:2rem 0 3rem;font-size:.95rem}
+footer a{color:var(--glass)}
+footer p{margin:.3rem 0;max-width:80ch}
+
+
+/* weather + schedule + contact */
+.wx{flex-wrap:wrap}.wx span,.wx b{white-space:nowrap}.wx[data-state=offline] b{display:none}
+.wx{margin-top:1.8rem;display:inline-flex;align-items:baseline;gap:.6rem;border:1px solid rgba(143,195,182,.5);border-radius:999px;padding:.5rem 1.2rem;font-size:.95rem;color:var(--sand)}
+.wx b{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1;color:var(--foam)}
+.wx[data-state=offline] b{color:var(--glass)}
+.onair{background:var(--tide);color:var(--foam)}
+.onair h2{color:var(--foam);margin-bottom:.6rem}
+.onair .lead{color:var(--sand);margin-bottom:2.2rem}
+.sch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.6rem 2.4rem}
+.sch-sport{font-family:var(--serif);font-weight:400;font-size:1.4rem;margin-bottom:.8rem;padding-top:.8rem;border-top:2px solid var(--glass)}
+.sch-sport a{color:var(--foam);text-decoration:none}.sch-sport a:hover,.sch-sport a:focus-visible{text-decoration:underline}
+.sch-list{list-style:none;padding:0;display:grid;gap:.9rem}
+.sch-game span{display:block}
+.sch-when{font-size:.9rem;font-weight:700;color:var(--glass)}
+.sch-opp{font-size:1.1rem;color:var(--foam)}
+.sch-meta{font-size:.9rem;color:var(--sand)}
+.sch-empty{color:var(--sand)}
+.sch-foot{margin-top:1.8rem;color:var(--sand);font-size:.95rem;max-width:none}
+.sch-foot a{color:var(--glass)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem 2.4rem;align-items:start;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(143,195,182,.3)}
+.contact h3{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--glass);margin-bottom:.3rem}
+.contact address{font-style:normal;color:var(--foam);font-size:1.1rem;line-height:1.5}
+.contact p{margin:0}.contact a{color:var(--foam);font-size:1.1rem}
+.credit{display:flex;flex-direction:column;gap:.5rem;text-decoration:none;justify-self:end;align-items:flex-start}
+.credit span{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--glass)}
+.credit img{width:170px;height:auto}
+@media (max-width:860px){
+  .credit{justify-self:start}
+  .hero .wrap,.split,.pair{grid-template-columns:1fr}
+  .hero{padding-top:6.5rem}
+  header.nav nav{display:none}
+  .hero .photo{border-radius:140px 140px 20px 20px;aspect-ratio:4/3.4}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top">The Wave <em>&amp;</em> Whiskey</a>
+  <nav aria-label="Sections"><a href="#room">The room</a><a href="#shelf">The shelf</a><a href="#rules">House rules</a><a href="#host">Your host</a><a href="#onair">Hawkeyes</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <div>
+      <h1>Where the tide meets the <em>barrel.</em></h1>
+      <p class="lede">Oak, amber and a long slow pour. A home bar for people who like their evenings unhurried.</p>
+      <div class="actions"><a class="btn" href="#room">Come in</a><a class="btn line" href="#host">Meet Kevin</a></div>
+      <p class="wx" data-weather data-state="loading"><span>Outside in Bondurant, IA</span> <b data-wx-temp>--</b> <span data-wx-desc></span></p>
+    </div>
+    <div class="photo"><picture><source srcset="../photos/bar-hero.webp" type="image/webp"><img src="../photos/bar-hero.jpg" alt="Kevin's basement bar: a live-edge slab on two whiskey barrels, leather stools and a lit back bar." width="1448" height="1086" fetchpriority="high"></picture></div>
+  </div>
+  <svg class="swell" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 50C120 10 240 10 360 40s240 40 360 10 240-40 360-10 240 40 360 10V90H0z"/></svg>
+</section>
+
+<section id="room"><div class="wrap split">
+  <div>
+    <h2>The room: one long slab, <em>two</em> barrels</h2>
+    <p>A single live-edge slab runs the length of the room, resting on whiskey barrels that once held something much better than furniture. Leather stools, a dark wall, and a back bar that glows like a lighthouse at the end of a long day.</p>
+    <p>It is a private home bar, built by hand for family and friends.</p>
+    <div class="pair">
+      <div><h3>The wave</h3><p>Everyone who comes down the stairs gets a wave hello. That is the house tradition. [NEEDS: Kevin to confirm the story behind the name]</p></div>
+      <div><h3>The whiskey</h3><p>A shelf with a lot of patience in it, poured neat or with one big cube.</p></div>
+    </div>
+  </div>
+  <figure><picture><source srcset="../photos/bar-barrels.webp" type="image/webp"><img src="../photos/bar-barrels.jpg" alt="Live-edge slab bar top on whiskey barrels with leather stools." width="1303" height="598" loading="lazy"></picture><figcaption>Slab, barrels, leather. Seats for the evening.</figcaption></figure>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Some evenings you ride the wave. Some you sip.</h2>
+  <p>The Wave and Whiskey is the second kind of place.</p>
+</div></section>
+
+<section id="shelf" class="shelf"><div class="wrap split">
+  <figure class="photo"><picture><source srcset="../photos/shelf.webp" type="image/webp"><img src="../photos/shelf.jpg" alt="Two lit oak shelves of whiskey and bourbon bottles against a dark wall." width="1800" height="1215" loading="lazy"></picture><figcaption>The back bar, lit from below.</figcaption></figure>
+  <div>
+    <h2>The shelf: pour what <em>moves</em> you</h2>
+    <p>Ask Kevin what is open tonight, and he will tell you why it matters.</p>
+    <div class="menu">
+      <div><span>The first pour</span><span>[NEEDS: Kevin's list]</span></div>
+      <div><span>The house old fashioned</span><span>[NEEDS: Kevin's recipe]</span></div>
+      <div><span>The bottle worth waiting for</span><span>[NEEDS: Kevin's pick]</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="rules" class="rules"><div class="wrap">
+  <h2>House rules, posted by the stairs</h2>
+  <ol>
+    <li><b>Wave hello.</b>Say hi when you come down. We will say it back.</li>
+    <li><b>No lemonade.</b>Nobody here was handed lemons, and if they were, we are pouring whiskey instead.</li>
+    <li><b>Slow down.</b>The good stuff is meant to be sipped, and so is the evening.</li>
+    <li><b>Ride home safe.</b>Know your limit and ask for a ride before you need one.</li>
+  </ol>
+  <p class="needs" style="margin-top:1.6rem">Draft house-rules copy. [NEEDS: Kevin to edit]</p>
+</div></section>
+
+<section id="host" class="prop"><div class="wrap split">
+  <figure><picture><source srcset="../photos/kevin-portrait.webp" type="image/webp"><img src="../photos/kevin-portrait.jpg" alt="Black and white photograph of a young Kevin in uniform and sunglasses, giving a thumbs up." width="1069" height="927" loading="lazy"></picture><figcaption>Kevin, in uniform. [NEEDS: year and place, if he wants them shown]</figcaption></figure>
+  <div>
+    <h2>Your host, Kevin Fina</h2>
+    <p style="margin-top:1rem">The builder, the pourer, and the reason the room feels like somebody's home.</p>
+    <p style="margin-top:1rem" class="needs">[NEEDS: Kevin's own words &mdash; why he built the bar]</p>
+    <div class="badges">
+      <figure><img src="../photos/honor-card.jpg" alt="Card reading: Honoring Kevin E Fina, The National Military Monument." width="618" height="618" loading="lazy"><figcaption>Honoring Kevin E. Fina, The National Military Monument.</figcaption></figure>
+      <figure><img src="../photos/fina-crest.jpg" alt="The Fina family shield: four vintage family portraits behind the name FINA." width="496" height="433" loading="lazy"><figcaption>The Fina family shield.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="onair" id="onair"><div class="wrap">
+  <h2>On the screen this week</h2>
+  <p class="lead">The Hawkeyes, whenever the tide goes out.</p>
+  <div data-schedule data-compact data-per="2" data-base="../"><p class="sch-foot">Loading the schedule&hellip; <a href="https://hawkeyesports.com/">hawkeyesports.com</a></p></div>
+</div></section>
+
+<section class="invite"><div class="wrap">
+  <h2 style="margin-top:.7rem">By invitation, always</h2>
+  <p>This is a private home bar, open by invitation only.</p>
+  <p class="needs">[NEEDS: how guests ask for an invitation &mdash; Kevin and Brian to decide]</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="contact">
+    <div><h3>Find the bar</h3><address>Grant Street S<br>Bondurant, IA</address></div>
+    <div><h3>Call Kevin</h3><p><a href="tel:+15159818918">(515) 981-8918</a></p></div>
+    <a class="credit" href="https://b-tuff.co" rel="noopener"><span>Designed by</span><img src="../brand/btuff-logo-white.png" alt="B-Tuff" width="420" height="49" loading="lazy"></a>
+  </div>
+  <p>&copy; 2026 The Wave and Whiskey. Private home bar, by invitation. Please drink responsibly; legal drinking age only.</p>
+  <p><a href="https://open-meteo.com/" rel="noopener">Weather by Open-Meteo</a> &middot; Concept 3 of 3 &middot; <a href="../">See all three versions</a> &middot; <a href="../speakeasy/">Speakeasy</a> &middot; <a href="../hawkeye/">Game-day</a></p>
+</div></footer>
+<script src="../assets/weather.js" defer></script>
+<script src="../assets/schedule.js" defer></script>
+</body>
+</html>
