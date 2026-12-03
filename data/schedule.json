@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T00:59:33Z",
+ "asOf": "2026-12-03T13:32:36Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -55,16 +55,6 @@
    }
   ],
   "mbball": [
-   {
-    "dt": "2026-12-02T00:00:00.000000Z",
-    "tba": false,
-    "venue": "away",
-    "opp": "Purdue",
-    "loc": "West Lafayette, Ind.",
-    "promo": "",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
    {
     "dt": "2026-12-08T00:00:00.000000Z",
     "tba": false,
@@ -154,19 +144,19 @@
     "promo": "Hoops for Troops",
     "tourney": "",
     "neutralPrep": "vs"
-   }
-  ],
-  "wbball": [
+   },
    {
-    "dt": "2026-12-02T00:00:00.000000Z",
+    "dt": "2027-01-13T01:30:00.000000Z",
     "tba": false,
     "venue": "away",
-    "opp": "Drake",
-    "loc": "Des Moines, Iowa",
+    "opp": "Rutgers",
+    "loc": "Piscataway, N.J.",
     "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
-   },
+   }
+  ],
+  "wbball": [
    {
     "dt": "2026-12-05T23:00:00.000000Z",
     "tba": false,
@@ -254,6 +244,16 @@
     "opp": "Northwestern",
     "loc": "Iowa City, Iowa",
     "promo": "Gold Out",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-01-17T23:00:00.000000Z",
+    "tba": false,
+    "venue": "home",
+    "opp": "Indiana",
+    "loc": "Iowa City, Iowa",
+    "promo": "Letterwinners Night",
     "tourney": "",
     "neutralPrep": "vs"
    }
