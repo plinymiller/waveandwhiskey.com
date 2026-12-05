@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T19:44:36Z",
+ "asOf": "2026-12-05T19:19:48Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -260,16 +260,6 @@
   ],
   "wrestling": [
    {
-    "dt": "2026-12-04T23:00:00.000000Z",
-    "tba": false,
-    "venue": "away",
-    "opp": "Pittsburgh",
-    "loc": "Pittsburgh, Pa.",
-    "promo": "",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
-   {
     "dt": "2026-12-12T01:00:00.000000Z",
     "tba": false,
     "venue": "away",
@@ -355,6 +345,16 @@
     "venue": "away",
     "opp": "Rutgers",
     "loc": "Piscataway, N.J.",
+    "promo": "",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-02-13T01:00:00.000000Z",
+    "tba": false,
+    "venue": "home",
+    "opp": "Nebraska",
+    "loc": "Iowa City, Iowa",
     "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
