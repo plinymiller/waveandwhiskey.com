@@ -9,8 +9,8 @@
 <style>
 :root{--bg:#121110;--cream:#efe6d2;--gold:#e2b12c;--muted:#b3a98f}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--cream);font-family:'Source Sans 3',Arial,sans-serif;font-size:1.15rem;line-height:1.65;min-height:100svh}
-.wrap{width:min(1100px,100%);padding:4rem 1.5rem;margin-inline:auto}
+body{background:var(--bg);color:var(--cream);font-family:'Source Sans 3',Arial,sans-serif;font-size:1.15rem;line-height:1.65;min-height:100dvh;margin:0;display:flex;flex-direction:column}
+.wrap{flex:1 0 auto;display:flex;flex-direction:column;width:min(1100px,100%);padding:4rem 1.5rem 1.5rem;margin-inline:auto}
 h1{font-family:'Zilla Slab',Georgia,serif;font-weight:700;font-size:clamp(2.8rem,7vw,5rem);line-height:1.1;color:var(--gold)}
 .sub{color:var(--muted);margin:1.2rem 0 3rem;max-width:60ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
@@ -24,12 +24,14 @@ a.card:hover,a.card:focus-visible{border-color:var(--gold);transform:translateY(
 .r .thumb img{filter:sepia(.5) saturate(1.2) contrast(1.05)}
 .m .thumb img{filter:contrast(1.1) saturate(1.05)}
 .h .thumb img{filter:grayscale(.3) contrast(1.1) sepia(.2)}
-p.foot{margin-top:3rem;color:var(--muted);font-size:1rem;max-width:72ch}
+p.foot{margin-top:auto;padding-top:3rem;color:var(--muted);font-size:1rem;max-width:72ch}
 p.btuff-co{margin-top:1.2rem;font-size:.85rem}
 p.btuff-co a{color:var(--gold)}
 
     a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
     a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
+
+.copy { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; white-space: nowrap; text-decoration: none; }
 </style>
 </head>
 <body>
@@ -42,7 +44,7 @@ p.btuff-co a{color:var(--gold)}
     <a class="card h" href="heritage/"><div class="thumb"><img src="photos/bar-hero.jpg" alt="Kevin&rsquo;s bar, Iowa heritage edition" width="1448" height="1086"></div><div class="t"><b>3. Iowa heritage</b><span>Barns, barn quilts, corn rows and river, in black and gold.</span></div></a>
   </div>
   <p class="foot">Private home bar. Draft concepts, not indexed. Items marked [NEEDS] are waiting on Kevin or Brian. An unofficial fan tribute, not affiliated with the University of Iowa or the Stead Family Children&rsquo;s Hospital.</p>
-  <p class="btuff-co"><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><img class="btuff-logo" src="/btuff-logo-white.svg" alt="B-Tuff" width="69" height="8"> company</a></p>
+  <p class="btuff-co"><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><img class="btuff-logo" src="/btuff-logo-white.svg" alt="B-Tuff" width="69" height="8"> company</a> &middot; <span class="copy">&copy; 2026 B-Tuff LLC</span></p>
 </div>
 </body>
 </html>
