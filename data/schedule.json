@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T00:33:57Z",
+ "asOf": "2026-12-08T22:26:39Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -65,16 +65,6 @@
    }
   ],
   "mbball": [
-   {
-    "dt": "2026-12-08T00:00:00.000000Z",
-    "tba": false,
-    "venue": "home",
-    "opp": "Indiana",
-    "loc": "Iowa City, Iowa",
-    "promo": "Gold Out",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
    {
     "dt": "2026-12-11T00:00:00.000000Z",
     "tba": false,
@@ -161,6 +151,16 @@
     "venue": "away",
     "opp": "Rutgers",
     "loc": "Piscataway, N.J.",
+    "promo": "",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-01-17T01:00:00.000000Z",
+    "tba": false,
+    "venue": "away",
+    "opp": "Nebraska",
+    "loc": "Lincoln, Neb.",
     "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
