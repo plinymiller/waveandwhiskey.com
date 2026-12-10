@@ -6,8 +6,8 @@
 <title>The Wave and Whiskey — Modern edition</title>
 <meta name="description" content="The Wave and Whiskey: a basement bar named for the Hawkeye Wave, the minute a stadium waves to the kids in the hospital window. Modern edition.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="preload" href="../fonts/Sora-normal-400-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="preload" href="/fonts/Sora-normal-400-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{--night:#0c0d0e;--night2:#16181a;--line:#2a2d30;--paper:#f2f3f1;--white:#fff;--text:#16181a;--muted:#575d62;--gold:#f6b800;--goldtext:#7a5800;
  --display:'Sora','Helvetica Neue',Arial,sans-serif;--body:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif}
@@ -89,12 +89,26 @@ details.sources ul{margin:.8rem 0 0 1.2rem;display:grid;gap:.4rem}
 
 /* host */
 .host .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.host .badges{margin-top:0;flex-wrap:nowrap;gap:1.4rem}
+.host .badges figure{width:auto;flex:1 1 0;min-width:0;align-self:flex-start}
+.host .badges img{aspect-ratio:1/1;object-fit:cover;width:100%;height:auto}
 .host figure.main img{border-radius:18px}
 .host figcaption{font-size:.95rem;color:var(--muted);padding-top:.7rem}
 .host h2{margin-bottom:1.2rem}
 .badges{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:2rem}
 .badges figure{width:min(190px,44%)}
 .badges img{border-radius:12px}
+
+/* bouncers */
+.bouncers{background:var(--white)}
+.bouncers h2{margin-bottom:2.2rem}
+.pups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
+@media (max-width:860px){.pups{grid-template-columns:1fr;gap:2rem}}
+.pup .ph{aspect-ratio:4/5;border-radius:18px;background:var(--paper);color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-weight:600;font-size:1.05rem;line-height:1.5;border:2px dashed #a9aeb2;padding:1.5rem}
+.pup .ph img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.pup figcaption{padding-top:1rem}
+.pup h3{font-size:1.9rem;letter-spacing:-.02em}
+.pup p{color:var(--muted);margin-top:.2rem}
 
 /* schedule */
 .sched{background:var(--night);color:#fff}
@@ -151,9 +165,9 @@ footer .btuff-co{margin-top:.75rem;font-size:.8rem;letter-spacing:.02em}
 <section class="hero" aria-label="Welcome">
 <header class="top"><div class="wrap">
   <a class="logo" href="#top">The Wave &amp; Whiskey</a>
-  <nav aria-label="Sections"><a href="#story">The Wave</a><a href="#room">The Room</a><a href="#host">The Hosts</a><a href="#games">Hawkeyes</a><a href="#rules">Rules</a></nav>
+  <nav aria-label="Sections"><a href="#story">The Wave</a><a href="#room">The Room</a><a href="#host">The Hosts</a><a href="#bouncers">The Bouncers</a><a href="#games">Hawkeyes</a><a href="#rules">Rules</a></nav>
 </div></header>
-  <div class="bg"><picture><source srcset="../photos/bar-hero.webp" type="image/webp"><img src="../photos/bar-hero.jpg" alt="Kevin and Chiree&rsquo;s basement bar: a live-edge slab bar top on two whiskey barrels, leather stools and a lit back bar of whiskey." width="1448" height="1086" fetchpriority="high"></picture></div>
+  <div class="bg"><picture><source srcset="/photos/bar-hero.webp" type="image/webp"><img src="/photos/bar-hero.jpg" alt="Kevin and Chiree&rsquo;s basement bar: a live-edge slab bar top on two whiskey barrels, leather stools and a lit back bar of whiskey." width="1448" height="1086" fetchpriority="high"></picture></div>
   <div class="ripple" id="ripple" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
     <h1>The Wave <em>&amp;</em> Whiskey</h1>
@@ -192,8 +206,8 @@ footer .btuff-co{margin-top:.75rem;font-size:.8rem;letter-spacing:.02em}
     </div>
   </div>
   <div class="mosaic">
-    <figure><picture><source srcset="../photos/bar-barrels.webp" type="image/webp"><img src="../photos/bar-barrels.jpg" alt="Live-edge slab bar top on two whiskey barrels with leather stools." width="1303" height="598" loading="lazy"></picture></figure>
-    <figure><picture><source srcset="../photos/shelf.webp" type="image/webp"><img src="../photos/shelf.jpg" alt="Two lit wood shelves of whiskey and bourbon bottles against a dark wall." width="1800" height="1215" loading="lazy"></picture></figure>
+    <figure><picture><source srcset="/photos/bar-barrels.webp" type="image/webp"><img src="/photos/bar-barrels.jpg" alt="Live-edge slab bar top on two whiskey barrels with leather stools." width="1303" height="598" loading="lazy"></picture></figure>
+    <figure><picture><source srcset="/photos/shelf.webp" type="image/webp"><img src="/photos/shelf.jpg" alt="Two lit wood shelves of whiskey and bourbon bottles against a dark wall." width="1800" height="1215" loading="lazy"></picture></figure>
   </div>
   <div class="menu">
     <div><span>Tonight&rsquo;s pour</span><span>[NEEDS: Kevin&rsquo;s list]</span></div>
@@ -203,21 +217,37 @@ footer .btuff-co{margin-top:.75rem;font-size:.8rem;letter-spacing:.02em}
 </div></section>
 
 <section id="host" class="host"><div class="wrap">
-  <figure class="main"><picture><source srcset="../photos/kevin-portrait.webp" type="image/webp"><img src="../photos/kevin-portrait.jpg" alt="Black and white photograph of Donnie Fina (DKF) in uniform and sunglasses, giving a thumbs up." width="1069" height="927" loading="lazy"></picture><figcaption>Donnie Fina (DKF), Kevin&rsquo;s dad.</figcaption></figure>
+  <div class="badges">
+    <figure><img src="/photos/honor-card.jpg" alt="Card reading: Honoring Kevin E Fina, The National Military Monument." width="618" height="618" loading="lazy"><figcaption>Honoring Kevin E. Fina, The National Military Monument.</figcaption></figure>
+    <figure><img src="/photos/fina-crest.jpg" alt="The Fina family shield: four vintage family portraits behind the name FINA, on a wood background." width="496" height="433" loading="lazy"><figcaption>The Fina family shield.</figcaption></figure>
+  </div>
   <div>
     <h2>Your hosts, Kevin &amp; Chiree</h2>
     <p>Kevin and Chiree built this room with love, for friends and family to gather. They stock the shelf and make sure everyone feels welcome the second they sit down.</p>
-    <p>In honor of Donnie Fina (DKF), Kevin&rsquo;s dad and Saranac Lake&rsquo;s Chief of Police.</p>
-    <div class="badges">
-      <figure><img src="../photos/honor-card.jpg" alt="Card reading: Honoring Kevin E Fina, The National Military Monument." width="618" height="618" loading="lazy"><figcaption>Honoring Kevin E. Fina, The National Military Monument.</figcaption></figure>
-      <figure><img src="../photos/fina-crest.jpg" alt="The Fina family shield: four vintage family portraits behind the name FINA, on a wood background." width="496" height="433" loading="lazy"><figcaption>The Fina family shield.</figcaption></figure>
-    </div>
+  </div>
+</div></section>
+
+<section id="bouncers" class="bouncers"><div class="wrap">
+  <h2>Meet the bouncers</h2>
+  <div class="pups">
+    <figure class="pup">
+      <div class="ph" role="img" aria-label="Photo of Bear coming soon"><span>Photo of Bear<br>coming soon</span></div>
+      <figcaption><h3>Bear</h3><p>Bio to come.</p></figcaption>
+    </figure>
+    <figure class="pup">
+      <div class="ph" role="img" aria-label="Photo of Benny coming soon"><span>Photo of Benny<br>coming soon</span></div>
+      <figcaption><h3>Benny</h3><p>Bio to come.</p></figcaption>
+    </figure>
+    <figure class="pup">
+      <div class="ph" role="img" aria-label="Photo of Gary coming soon"><span>Photo of Gary<br>coming soon</span></div>
+      <figcaption><h3>Gary</h3><p>Bio to come.</p></figcaption>
+    </figure>
   </div>
 </div></section>
 
 <section id="games" class="sched"><div class="wrap">
   <h2>Upcoming Hawkeyes</h2>
-  <div data-schedule data-per="4" data-base="../"><p class="sch-foot">Loading the schedule&hellip; <a href="https://hawkeyesports.com/">hawkeyesports.com</a></p></div>
+  <div data-schedule data-per="4" data-base="/"><p class="sch-foot">Loading the schedule&hellip; <a href="https://hawkeyesports.com/">hawkeyesports.com</a></p></div>
 </div></section>
 
 <section id="rules" class="rules"><div class="wrap">
@@ -231,15 +261,15 @@ footer .btuff-co{margin-top:.75rem;font-size:.8rem;letter-spacing:.02em}
   <div class="contact">
     <div><h3>Find the bar</h3><address>Grant Street S<br>Bondurant, IA</address></div>
     <div><h3>Call Kevin</h3><p><a href="tel:+15159818918">(515) 981-8918</a></p></div>
-    <a class="credit" href="https://b-tuff.co" rel="noopener"><span>Designed by</span><img src="../brand/btuff-logo-white.png" alt="B-Tuff" width="420" height="49" loading="lazy"></a>
+    <a class="credit" href="https://b-tuff.co" rel="noopener"><span>Designed by</span><img src="/brand/btuff-logo-white.png" alt="B-Tuff" width="420" height="49" loading="lazy"></a>
   </div>
   <p>&copy; 2026 The Wave and Whiskey. Private home bar, by invitation. Please drink responsibly; legal drinking age only.</p>
   <p>An unofficial fan tribute. Not affiliated with, sponsored by or endorsed by the University of Iowa, UI Health Care, the Stead Family Children&rsquo;s Hospital or any athletic conference.</p>
-  <p><a href="https://open-meteo.com/" rel="noopener">Weather by Open-Meteo</a> &middot; Concept 2 of 3 &middot; <a href="../">See all three versions</a> &middot; <a href="../retro/">Retro</a> &middot; <a href="../heritage/">Heritage</a></p>
+  <p><a href="https://open-meteo.com/" rel="noopener">Weather by Open-Meteo</a></p>
   <p class="btuff-co"><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><img class="btuff-logo" src="/btuff-logo-white.svg" alt="B-Tuff" width="69" height="8"> company</a> &middot; <span class="copy">&copy; 2026 B-Tuff LLC</span></p>
 </div></footer>
-<script src="../assets/weather.js" defer></script>
-<script src="../assets/schedule.js" defer></script>
-<script src="../assets/wave.js" defer></script>
+<script src="/assets/weather.js" defer></script>
+<script src="/assets/schedule.js" defer></script>
+<script src="/assets/wave.js" defer></script>
 </body>
 </html>
