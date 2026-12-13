@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T04:16:44Z",
+ "asOf": "2026-12-13T02:59:07Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -270,16 +270,6 @@
   ],
   "wrestling": [
    {
-    "dt": "2026-12-12T01:00:00.000000Z",
-    "tba": false,
-    "venue": "away",
-    "opp": "Northern Iowa",
-    "loc": "Cedar Falls, Iowa",
-    "promo": "Dual in the Dome",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
-   {
     "dt": "2027-01-02T13:00:00.000000Z",
     "tba": false,
     "venue": "neutral",
@@ -364,6 +354,16 @@
     "tba": false,
     "venue": "home",
     "opp": "Nebraska",
+    "loc": "Iowa City, Iowa",
+    "promo": "",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-02-22T01:00:00.000000Z",
+    "tba": false,
+    "venue": "home",
+    "opp": "Oklahoma State",
     "loc": "Iowa City, Iowa",
     "promo": "",
     "tourney": "",
