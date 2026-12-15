@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T02:31:26Z",
+ "asOf": "2026-12-15T08:43:13Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -270,10 +270,40 @@
   ],
   "wrestling": [
    {
-    "dt": "2027-01-02T13:00:00.000000Z",
+    "dt": "2027-01-02T16:00:00.000000Z",
     "tba": false,
     "venue": "neutral",
-    "opp": "Soldier Salute",
+    "opp": "Soldier Salute - Session I",
+    "loc": "Coralville, Iowa",
+    "promo": "",
+    "tourney": "Soldier Salute",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-01-02T21:30:00.000000Z",
+    "tba": false,
+    "venue": "neutral",
+    "opp": "Soldier Salute - Session II",
+    "loc": "Coralville, Iowa",
+    "promo": "",
+    "tourney": "Soldier Salute",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-01-03T17:00:00.000000Z",
+    "tba": false,
+    "venue": "neutral",
+    "opp": "Soldier Salute - Session III",
+    "loc": "Coralville, Iowa",
+    "promo": "",
+    "tourney": "Soldier Salute",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-01-03T23:00:00.000000Z",
+    "tba": false,
+    "venue": "neutral",
+    "opp": "Soldier Salute - Session IV",
     "loc": "Coralville, Iowa",
     "promo": "",
     "tourney": "Soldier Salute",
@@ -335,36 +365,6 @@
     "venue": "away",
     "opp": "Penn State",
     "loc": "University Park, Pa.",
-    "promo": "",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
-   {
-    "dt": "2027-02-07T17:00:00.000000Z",
-    "tba": false,
-    "venue": "away",
-    "opp": "Rutgers",
-    "loc": "Piscataway, N.J.",
-    "promo": "",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
-   {
-    "dt": "2027-02-13T01:00:00.000000Z",
-    "tba": false,
-    "venue": "home",
-    "opp": "Nebraska",
-    "loc": "Iowa City, Iowa",
-    "promo": "",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
-   {
-    "dt": "2027-02-22T01:00:00.000000Z",
-    "tba": false,
-    "venue": "home",
-    "opp": "Oklahoma State",
-    "loc": "Iowa City, Iowa",
     "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
