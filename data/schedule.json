@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T17:14:16Z",
+ "asOf": "2026-12-18T16:48:48Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -65,16 +65,6 @@
    }
   ],
   "mbball": [
-   {
-    "dt": "2026-12-18T02:00:00.000000Z",
-    "tba": false,
-    "venue": "home",
-    "opp": "Bethune-Cookman",
-    "loc": "Iowa City, Iowa",
-    "promo": "Holiday Hoopin'",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
    {
     "dt": "2026-12-22T00:00:00.000000Z",
     "tba": false,
@@ -162,6 +152,16 @@
     "opp": "Ohio State",
     "loc": "Columbus, Ohio",
     "promo": "",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-01-30T22:00:00.000000Z",
+    "tba": false,
+    "venue": "home",
+    "opp": "Nebraska",
+    "loc": "Iowa City, Iowa",
+    "promo": "Black & Gold Stripe Out",
     "tourney": "",
     "neutralPrep": "vs"
    }
