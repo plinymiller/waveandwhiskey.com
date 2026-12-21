@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T16:11:33Z",
+ "asOf": "2026-12-21T20:17:06Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -8,7 +8,7 @@
     "tba": false,
     "venue": "neutral",
     "opp": "Notre Dame",
-    "loc": "Dallas, Texas",
+    "loc": "Arlington, Texas",
     "promo": "Cotton Bowl | CFP Quarterfinal",
     "tourney": "College Football Playoff",
     "neutralPrep": "vs"
@@ -168,16 +168,6 @@
   ],
   "wbball": [
    {
-    "dt": "2026-12-21T01:30:00.000000Z",
-    "tba": false,
-    "venue": "home",
-    "opp": "Northern Illinois",
-    "loc": "Iowa City, Iowa",
-    "promo": "Holiday Hoopin'",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
-   {
     "dt": "2026-12-29T18:00:00.000000Z",
     "tba": false,
     "venue": "away",
@@ -264,6 +254,16 @@
     "opp": "Wisconsin",
     "loc": "Iowa City, Iowa",
     "promo": "Hawkeye Women Rise",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-02-05T01:30:00.000000Z",
+    "tba": false,
+    "venue": "away",
+    "opp": "Nebraska",
+    "loc": "Lincoln, Neb.",
+    "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
    }
