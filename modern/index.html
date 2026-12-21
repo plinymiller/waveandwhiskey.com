@@ -89,8 +89,9 @@ details.sources ul{margin:.8rem 0 0 1.2rem;display:grid;gap:.4rem}
 
 /* host */
 .host .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,5rem);align-items:center}
-.host .badges{margin-top:0;flex-wrap:nowrap;gap:1.4rem}
-.host .badges figure{width:auto;flex:1 1 0;min-width:0;align-self:flex-start}
+.host .portrait img{width:100%;height:auto;border-radius:18px}
+.host .host-text .badges{margin-top:2.2rem;flex-wrap:nowrap;gap:1.4rem}
+.host .badges figure{width:min(190px,44%);flex:0 1 190px;min-width:0;align-self:flex-start}
 .host .badges img{aspect-ratio:1/1;object-fit:cover;width:100%;height:auto}
 .host figure.main img{border-radius:18px}
 .host figcaption{font-size:.95rem;color:var(--muted);padding-top:.7rem}
@@ -142,6 +143,11 @@ footer p{margin:.4rem 0;max-width:90ch}
 .credit img{width:170px;height:auto}
 @media (max-width:860px){
  .story .wrap,.host .wrap,.room .lead{grid-template-columns:1fr}
+ .host .portrait{order:2}
+ .host .host-text{display:contents}
+ .host .host-text h2{order:1}
+ .host .host-text p{order:3}
+ .host .host-text .badges{order:4;margin-top:.6rem}
  .story .side{position:static}
  .mosaic{grid-template-columns:1fr}
  .nums .wrap{grid-template-columns:1fr 1fr}
@@ -217,13 +223,14 @@ footer .btuff-co{margin-top:.75rem;font-size:.8rem;letter-spacing:.02em}
 </div></section>
 
 <section id="host" class="host"><div class="wrap">
-  <div class="badges">
-    <figure><img src="/photos/honor-card.jpg" alt="Card reading: Honoring Kevin E Fina, The National Military Monument." width="618" height="618" loading="lazy"><figcaption>Honoring Kevin E. Fina, The National Military Monument.</figcaption></figure>
-    <figure><img src="/photos/fina-crest.jpg" alt="The Fina family shield: four vintage family portraits behind the name FINA, on a wood background." width="496" height="433" loading="lazy"><figcaption>The Fina family shield.</figcaption></figure>
-  </div>
-  <div>
+  <figure class="portrait"><img src="/photos/kevin-chiree.jpg" alt="Kevin, in a flat cap, vest and bow tie, and Chiree, in a burgundy fringed dress and pearls, standing in front of their Bulleit Bourbon barrel bar." width="1200" height="1600" loading="lazy"></figure>
+  <div class="host-text">
     <h2>Your hosts, Kevin &amp; Chiree</h2>
     <p>Kevin and Chiree built this room with love, for friends and family to gather. They stock the shelf and make sure everyone feels welcome the second they sit down.</p>
+    <div class="badges">
+      <figure><img src="/photos/honor-card.jpg" alt="Card reading: Honoring Kevin E Fina, The National Military Monument." width="618" height="618" loading="lazy"><figcaption>Honoring Kevin E. Fina, The National Military Monument.</figcaption></figure>
+      <figure><img src="/photos/fina-crest.jpg" alt="The Fina family shield: four vintage family portraits behind the name FINA, on a wood background." width="496" height="433" loading="lazy"><figcaption>The Fina family shield.</figcaption></figure>
+    </div>
   </div>
 </div></section>
 
