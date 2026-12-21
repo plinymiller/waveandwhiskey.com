@@ -104,8 +104,8 @@ details.sources ul{margin:.8rem 0 0 1.2rem;display:grid;gap:.4rem}
 .bouncers h2{margin-bottom:2.2rem}
 .pups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
 @media (max-width:860px){.pups{grid-template-columns:1fr;gap:2rem}}
-.pup .ph{aspect-ratio:4/5;border-radius:18px;background:var(--paper);color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-weight:600;font-size:1.05rem;line-height:1.5;border:2px dashed #a9aeb2;padding:1.5rem}
-.pup .ph img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.pup .ph{aspect-ratio:4/5;border-radius:18px;background:var(--paper);overflow:hidden}
+.pup .ph img{width:100%;height:100%;object-fit:cover;display:block}
 .pup figcaption{padding-top:1rem}
 .pup h3{font-size:1.9rem;letter-spacing:-.02em}
 .pup p{color:var(--muted);margin-top:.2rem}
@@ -231,15 +231,15 @@ footer .btuff-co{margin-top:.75rem;font-size:.8rem;letter-spacing:.02em}
   <h2>Meet the bouncers</h2>
   <div class="pups">
     <figure class="pup">
-      <div class="ph" role="img" aria-label="Photos of Bear coming soon"><span>Photos<br>coming soon</span></div>
+      <div class="ph"><img src="/photos/bear.jpg" alt="Bear, a dark gray curly-coated dog, sitting on a blue outdoor chair and looking to the right." width="1080" height="1350" loading="lazy"></div>
       <figcaption><h3>Bear</h3><p>Bio to come.</p></figcaption>
     </figure>
     <figure class="pup">
-      <div class="ph" role="img" aria-label="Photos of Benny coming soon"><span>Photos<br>coming soon</span></div>
+      <div class="ph"><img src="/photos/benny.jpg" alt="Benny, a tan short-haired dog, standing on a carpet in the foreground with a small gray dog behind him." width="1080" height="1350" loading="lazy"></div>
       <figcaption><h3>Benny</h3><p>Bio to come.</p></figcaption>
     </figure>
     <figure class="pup">
-      <div class="ph" role="img" aria-label="Photos of Gary coming soon"><span>Photos<br>coming soon</span></div>
+      <div class="ph"><img src="/photos/gary.jpg" alt="Gary, a ginger tabby cat with green eyes, resting on someone’s lap." width="1080" height="1350" loading="lazy"></div>
       <figcaption><h3>Gary</h3><p>Bio to come.</p></figcaption>
     </figure>
   </div>
