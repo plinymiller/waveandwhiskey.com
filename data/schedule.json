@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T18:54:00Z",
+ "asOf": "2026-12-30T18:32:11Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
@@ -65,16 +65,6 @@
    }
   ],
   "mbball": [
-   {
-    "dt": "2026-12-30T01:30:00.000000Z",
-    "tba": false,
-    "venue": "home",
-    "opp": "South Dakota",
-    "loc": "Iowa City, Iowa",
-    "promo": "Home for the Holidays",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
    {
     "dt": "2027-01-02T17:00:00.000000Z",
     "tba": false,
@@ -164,19 +154,19 @@
     "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
-   }
-  ],
-  "wbball": [
+   },
    {
-    "dt": "2026-12-29T18:00:00.000000Z",
-    "tba": false,
+    "dt": "2027-02-06T22:30:00.000000Z",
+    "tba": true,
     "venue": "away",
-    "opp": "Illinois",
-    "loc": "Champaign, Ill.",
+    "opp": "UCLA",
+    "loc": "Los Angeles, Calif.",
     "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
-   },
+   }
+  ],
+  "wbball": [
    {
     "dt": "2027-01-01T19:00:00.000000Z",
     "tba": false,
@@ -263,6 +253,16 @@
     "venue": "away",
     "opp": "Nebraska",
     "loc": "Lincoln, Neb.",
+    "promo": "",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-02-07T17:00:00.000000Z",
+    "tba": false,
+    "venue": "away",
+    "opp": "Michigan",
+    "loc": "Ann Arbor, Mich.",
     "promo": "",
     "tourney": "",
     "neutralPrep": "vs"
