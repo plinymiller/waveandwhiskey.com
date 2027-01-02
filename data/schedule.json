@@ -1,18 +1,8 @@
 {
- "asOf": "2027-01-01T18:53:44Z",
+ "asOf": "2027-01-02T17:26:29Z",
  "source": "https://hawkeyesports.com/",
  "sports": {
   "football": [
-   {
-    "dt": "2027-01-01T17:10:00.000000Z",
-    "tba": false,
-    "venue": "neutral",
-    "opp": "Notre Dame",
-    "loc": "Arlington, Texas",
-    "promo": "Cotton Bowl | CFP Quarterfinal",
-    "tourney": "College Football Playoff",
-    "neutralPrep": "vs"
-   },
    {
     "dt": "2027-08-28T17:45:00.000000Z",
     "tba": true,
@@ -168,16 +158,6 @@
   ],
   "wbball": [
    {
-    "dt": "2027-01-01T19:00:00.000000Z",
-    "tba": false,
-    "venue": "away",
-    "opp": "Michigan State",
-    "loc": "East Lansing, Mich.",
-    "promo": "",
-    "tourney": "",
-    "neutralPrep": "vs"
-   },
-   {
     "dt": "2027-01-06T01:00:00.000000Z",
     "tba": false,
     "venue": "home",
@@ -264,6 +244,16 @@
     "opp": "Michigan",
     "loc": "Ann Arbor, Mich.",
     "promo": "",
+    "tourney": "",
+    "neutralPrep": "vs"
+   },
+   {
+    "dt": "2027-02-12T00:00:00.000000Z",
+    "tba": false,
+    "venue": "home",
+    "opp": "USC",
+    "loc": "Iowa City, Iowa",
+    "promo": "Black Out",
     "tourney": "",
     "neutralPrep": "vs"
    }
